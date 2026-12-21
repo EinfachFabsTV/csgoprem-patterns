@@ -60,3 +60,13 @@ Nach spätestens 6 Stunden haben alle Nutzer den neuen Stand, mit „Listen jetz
 | ★ Talon Knife \| Fade | 100% (24) · 99% (64) · … · 90% (30) (11 Stufen) |
 | ★ M9 Bayonet \| Fade | 100% (28) · 99% (61) · … · 90% (45) (11 Stufen) |
 | ★ Bayonet \| Fade | 100% (31) · 99% (56) · … · 90% (50) (11 Stufen) |
+
+## version.json
+
+[`version.json`](version.json) nennt die Version von CSGOPremier Tools, die gerade im **Chrome Web Store** freigegeben ist. Store-Installationen lesen sie zusätzlich zur Store-Abfrage von Chrome, die oft gedrosselt wird, und zeigen dann „Version X ist da“.
+
+```json
+{ "version": "0.14.1" }
+```
+
+Erst ändern, wenn Google die Version im Store freigegeben hat. Vorher kann Chrome sie noch nicht laden.
