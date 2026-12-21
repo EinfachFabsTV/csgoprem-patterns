@@ -49,7 +49,14 @@ Nach spätestens 6 Stunden haben alle Nutzer den neuen Stand, mit „Listen jetz
 | Skin | Stufen |
 |---|---|
 | AK-47 \| Case Hardened | #1 (1) · High Tier (6) · Rank 1 (13) · Rank 2 (53) · Rank 3 (30) |
-| Five-SeveN \| Case Hardened | #1 (2) · #2 (1) · Rank 1 (6) · Rank 2 (12) · Rank 3 (35) · Rank 4 (30) · Rank 5 (71) |
+| Five-SeveN \| Case Hardened | #1 (2) · #2 (1) · … · Rank 5 (71) (7 Stufen) |
 | ★ Karambit \| Case Hardened | #1 (1) · Tier 1 (11) · Tier 2 (29) · Tier 3 (58) · Tier 4 (54) |
 | ★ M9 Bayonet \| Case Hardened | #1 (1) · Rank 1 (13) · Rank 2 (29) · Rank 3 (44) · Rank 4 (61) |
 | ★ Skeleton Knife \| Case Hardened | #1 (1) · Tier 1 (6) · Tier 2 (16) · Tier 3 (38) · Tier 4 (69) |
+| Glock-18 \| Fade | 100% (31) · 99% (56) · … · 90% (50) (11 Stufen) |
+| ★ Butterfly Knife \| Fade | 100% (24) · 99% (48) · … · 90% (48) (11 Stufen) |
+| ★ Skeleton Knife \| Fade | 100% (24) · 99% (48) · … · 90% (48) (11 Stufen) |
+| ★ Karambit \| Fade | 100% (24) · 99% (64) · … · 90% (30) (11 Stufen) |
+| ★ Talon Knife \| Fade | 100% (24) · 99% (64) · … · 90% (30) (11 Stufen) |
+| ★ M9 Bayonet \| Fade | 100% (28) · 99% (61) · … · 90% (45) (11 Stufen) |
+| ★ Bayonet \| Fade | 100% (31) · 99% (56) · … · 90% (50) (11 Stufen) |
